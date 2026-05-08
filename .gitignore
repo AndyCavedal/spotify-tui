@@ -1,0 +1,40 @@
+# Secrets / credenciales
+.env
+*.env.local
+
+# Cache de token de Spotipy (por si se genera en el repo)
+.cache
+.cache-*
+spotify-tui-token
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Distribución / build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editores / SO
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
